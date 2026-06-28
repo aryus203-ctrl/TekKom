@@ -1,0 +1,57 @@
+# ============================================================
+#  Contoh Program Lanjutan - Bahasa Sunda
+# ============================================================
+
+# --- FizzBuzz ---
+cetak("=== FizzBuzz Bahasa Sunda ===")
+kanggo bilangan dina rentang(1, 21):
+    upami bilangan % 15 == 0:
+        cetak("FizzBuzz")
+    upami_sanes bilangan % 3 == 0:
+        cetak("Fizz")
+    upami_sanes bilangan % 5 == 0:
+        cetak("Buzz")
+    sanes:
+        cetak(bilangan)
+
+# --- Fibonacci ---
+cetak("=== Fibonacci ===")
+fungsi fibonacci(n):
+    upami n <= 1:
+        balik n
+    sanes:
+        balik fibonacci(n - 1) + fibonacci(n - 2)
+
+kanggo x dina rentang(0, 10):
+    cetak(fibonacci(x))
+
+# --- List & Fungsi ---
+cetak("=== Operasi Daptar ===")
+angka = [3, 1, 4, 1, 5, 9, 2, 6]
+cetak("Panjang:", panjang(angka))
+
+fungsi jumlah_list(lst):
+    total = 0
+    kanggo item dina lst:
+        total += item
+    balik total
+
+cetak("Jumlah:", jumlah_list(angka))
+
+# --- Cek Prima ---
+fungsi cek_prima(n):
+    upami n < 2:
+        balik salah
+    angka_cek = 2
+    salami angka_cek * angka_cek <= n:
+        upami n % angka_cek == 0:
+            balik salah
+        angka_cek += 1
+    balik leres
+
+cetak("=== Bilangan Prima nepi ka 30 ===")
+kanggo num dina rentang(2, 31):
+    upami cek_prima(num):
+        cetak(num, "- prima")
+
+cetak("Réngsé!")

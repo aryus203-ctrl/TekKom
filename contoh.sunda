@@ -1,0 +1,70 @@
+# ============================================================
+#  Contoh Program Bahasa Sunda
+#  Jalankeun: python compiler.py contoh.sunda
+# ============================================================
+
+# --- 1. Variabel & Cetak ---
+ngaran = "Asep"
+umur = 20
+cetak("Wilujeng sumping,", ngaran)
+cetak("Umur:", umur)
+
+# --- 2. Operasi Aritmetika ---
+a = 10
+b = 3
+cetak("Tambah:", a + b)
+cetak("Kurang:", a - b)
+cetak("Kali:", a * b)
+cetak("Bagi:", a / b)
+cetak("Modulo:", a % b)
+
+# --- 3. Kondisi upami/sanes ---
+nilai = 85
+upami nilai >= 90:
+    cetak("Peunteun: A - Luar biasa!")
+upami_sanes nilai >= 75:
+    cetak("Peunteun: B - Sae pisan!")
+upami_sanes nilai >= 60:
+    cetak("Peunteun: C - Lumayan")
+sanes:
+    cetak("Peunteun: D - Kedah diajar deui")
+
+# --- 4. Loop salami (while) ---
+cetak("Itungan mundur:")
+n = 5
+salami n > 0:
+    cetak(n)
+    n = n - 1
+cetak("Réngsé!")
+
+# --- 5. Loop kanggo (for) ---
+cetak("Daftar buah:")
+buah_list = ["Mangga", "Alpukat", "Nanas", "Jambu"]
+kanggo buah dina buah_list:
+    cetak("-", buah)
+
+# --- 6. Fungsi ---
+fungsi tambahkeun(x, y):
+    balik x + y
+
+fungsi faktorial(n):
+    upami n <= 1:
+        balik 1
+    sanes:
+        balik n * faktorial(n - 1)
+
+hasil = tambahkeun(7, 8)
+cetak("7 + 8 =", hasil)
+
+cetak("Faktorial 5 =", faktorial(5))
+
+# --- 7. Boolean ---
+status = leres
+upami status:
+    cetak("Statusna leres (True)")
+sanes:
+    cetak("Statusna salah (False)")
+
+# --- 8. String ---
+salam = "Sampurasun!"
+cetak(salam)
